@@ -5,7 +5,7 @@ SilvKing's Titan Mod was created by SilvKing432 (me). It's made for a multitude 
 # Table of Contents
 - 0: [[Download and Setup|Download and Setup]]
 - 1: [[New Items|New Items]]
-- 2: [[New Monbsters|New Monsters]]
+- 2: [[New Monsters|New Monsters]]
 - 3: [[New Structures|New Structures]]
 - 4: [[The Dark World|The Dark World]]
 - 5: [[Titan and Dark Titan|Titan and Dark Titan]]
