@@ -4,9 +4,105 @@ If you want to continue ahead:
 - [[Introduction|Home]]
 - [[The Dark World|The Dark World]]
 # Overworld Structures
+## Titanium Castle
+<div style="max-width: 500px; border: 1px solid #d0d7de; border-radius: 8px; overflow: hidden; font-family: sans-serif; margin-bottom: 20px;">
+  <div style="background-color: #24292f; color: white; padding: 15px; text-align: center; font-size: 1.5em; font-weight: bold;">
+  </div>
+  <table style="width: 100%; border-collapse: collapse;">
+    <tr>
+      <td style="padding: 12px; border-bottom: 1px solid #d0d7de; background-color: #f6f8fa; width: 40%;"><b>🌍 Spawn Biome</b></td>
+      <td style="padding: 12px; border-bottom: 1px solid #d0d7de;">All Mountain Biomes</td>
+    </tr>
+    <tr>
+      <td style="padding: 12px; border-bottom: 1px solid #d0d7de; background-color: #f6f8fa;"><b>🎲 Rarity</b></td>
+      <td style="padding: 12px; border-bottom: 1px solid #d0d7de;">
+        <span style="background-color: #fff5b1; padding: 2px 6px; border-radius: 4px; border: 1px solid #d4a017;">Very Rare</span> 
+        <small>(Spacing: 40 chunks)</small>
+      </td>
+    </tr>
+    <tr>
+      <td style="padding: 12px; background-color: #f6f8fa;"><b>📏 Size</b></td>
+      <td style="padding: 12px;">Small (1 chunk)</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+
+The Titanium Castle contains various different Blocks which can only be found there.
+## Desert Dungeon
+<div style="max-width: 500px; border: 1px solid #d0d7de; border-radius: 8px; overflow: hidden; font-family: sans-serif; margin-bottom: 20px;">
+  <div style="background-color: #24292f; color: white; padding: 15px; text-align: center; font-size: 1.5em; font-weight: bold;">
+  </div>
+  <table style="width: 100%; border-collapse: collapse;">
+    <tr>
+      <td style="padding: 12px; border-bottom: 1px solid #d0d7de; background-color: #f6f8fa; width: 40%;"><b>🌍 Spawn Biome</b></td>
+      <td style="padding: 12px; border-bottom: 1px solid #d0d7de;">Desert, Eroded Badlands, Badlands, Wooded Badlands</td>
+    </tr>
+    <tr>
+      <td style="padding: 12px; border-bottom: 1px solid #d0d7de; background-color: #f6f8fa;"><b>🎲 Rarity</b></td>
+      <td style="padding: 12px; border-bottom: 1px solid #d0d7de;">
+        <span style="background-color: #fff5b1; padding: 2px 6px; border-radius: 4px; border: 1px solid #d4a017;">Uncommon</span> 
+        <small>(Spacing: 16 chunks)</small>
+      </td>
+    </tr>
+    <tr>
+      <td style="padding: 12px; background-color: #f6f8fa;"><b>📏 Size</b></td>
+      <td style="padding: 12px;">Medium (5-10 chunks)</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+
+The Desert Dungeon is a hard to find Dungeon containing lots of different randomly generated rooms. It is a good place to find Titanium and other goods. 
+Be prepared to face Titan Players in there.
+## Lava Arena
+<div style="max-width: 500px; border: 1px solid #d0d7de; border-radius: 8px; overflow: hidden; font-family: sans-serif; margin-bottom: 20px;">
+  <div style="background-color: #24292f; color: white; padding: 15px; text-align: center; font-size: 1.5em; font-weight: bold;">
+  </div>
+  <table style="width: 100%; border-collapse: collapse;">
+    <tr>
+      <td style="padding: 12px; border-bottom: 1px solid #d0d7de; background-color: #f6f8fa; width: 40%;"><b>🌍 Spawn Biome</b></td>
+      <td style="padding: 12px; border-bottom: 1px solid #d0d7de;">Plains</td>
+    </tr>
+    <tr>
+      <td style="padding: 12px; border-bottom: 1px solid #d0d7de; background-color: #f6f8fa;"><b>🎲 Rarity</b></td>
+      <td style="padding: 12px; border-bottom: 1px solid #d0d7de;">
+        <span style="background-color: #fff5b1; padding: 2px 6px; border-radius: 4px; border: 1px solid #d4a017;">Very Rare</span> 
+        <small>(Spacing: 80 chunks)</small>
+      </td>
+    </tr>
+    <tr>
+      <td style="padding: 12px; background-color: #f6f8fa;"><b>📏 Size</b></td>
+      <td style="padding: 12px;">Medium (6 chunks)</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+
+## Stronghold
+This one isnt new but very different. It is a lot bigger and much harder to find the portal room. It also contains Titan Players guarding the End Dimension.
 # Nether Structures
 # End Structures
 # Dark World Structures
-These can be found in the next Chapter
-- [[Introduction|Home]]
-- [[The Dark World|The Dark World]]
+## Dark Bastions
+All 4 Bastion Types are back. But different.
+Unlike the bastion ruines in the nether, these are actively maintained and newly renovated. 
+Each one contains a special challenge which rewards you with 4 Dark Titan Ingots when completed.
+Spoilers on these Challanges here:
+<details>
+  <summary style="cursor: pointer; padding: 10px; background-color: #f6f8fa; border: 1px solid #d0d7de; border-radius: 6px; font-weight: bold;">
+   Click to reveal Spoiler: Bastion Challenges
+  </summary>
+  
+  <div style="padding: 15px; border: 1px solid #d0d7de; border-top: none; border-radius: 0 0 6px 6px;">
+    
+Bridge: Find 5 Hidden Levers inside the Bastion to reveal the Treasure Room
+
+Treasure: Break into the heavily guarded Treasure Room to retrieve the Treasure
+
+Stables: Find the Journal of a Piglin and follow its riddle to find the Treasure
+
+Housing: Activate a Redstone Machine with 5 Levers revealing a hidden entrance to the Treasure Room
+ 
+  </div>
+</details>
