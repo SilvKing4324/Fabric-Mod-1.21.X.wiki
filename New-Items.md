@@ -76,8 +76,8 @@ TODO
 ### Use:
 Best Horse Armor.
 ## Silv Smithing Template
-### How to obtain:
-TODO
+### How to obtain: 
+Rarely found in the Desert Dungeon Note Block Puzzle
 ## Titan Bow:
 ### How to obtain:
 TODO
