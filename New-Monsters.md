@@ -219,13 +219,13 @@ The Boss of the Magna Family and protector of the Dark World Orb. He is very har
   <tbody>
     <tr>
       <td style="padding: 10px; border: 1px solid #d0d7de;"><b>Titan Potion</b></td>
-      <td style="padding: 10px; border: 1px solid #d0d7de; text-align: center;">83%/33%</td>
+      <td style="padding: 10px; border: 1px solid #d0d7de; text-align: center;">at 83%/33%</td>
       <td style="padding: 10px; border: 1px solid #d0d7de; text-align: center;">2x</td>
       <td style="padding: 10px; border: 1px solid #d0d7de;">The boss drinks a potion of Strength 1/2 for the rest of the fight.</td>
     </tr>
     <tr style="background-color: #f6f8fa;">
       <td style="padding: 10px; border: 1px solid #d0d7de;"><b>Titan Shield</b></td>
-      <td style="padding: 10px; border: 1px solid #d0d7de; text-align: center;">&lt; 100%/50%/16%</td>
+      <td style="padding: 10px; border: 1px solid #d0d7de; text-align: center;">at 100%/50%/16%</td>
       <td style="padding: 10px; border: 1px solid #d0d7de; text-align: center;">3x</td>
       <td style="padding: 10px; border: 1px solid #d0d7de;">Teleports to middle spawns minions and activates a shield. Defeat the minions to break his shield.</td>
     </tr>
@@ -237,26 +237,26 @@ The Boss of the Magna Family and protector of the Dark World Orb. He is very har
     </tr>
     <tr style="background-color: #f6f8fa;">
       <td style="padding: 10px; border: 1px solid #d0d7de;"><b>Gravity Grab</b></td>
-      <td style="padding: 10px; border: 1px solid #d0d7de; text-align: center;">66%</td>
+      <td style="padding: 10px; border: 1px solid #d0d7de; text-align: center;">at 66%</td>
       <td style="padding: 10px; border: 1px solid #d0d7de; text-align: center;">1x</td>
       <td style="padding: 10px; border: 1px solid #d0d7de;">Surrounds itself in darkness and trys to drag you into the air trapping you. Throws you to the ground after 10 seconds.</td>
     </tr>
     <tr>
       <td style="padding: 10px; border: 1px solid #d0d7de;"><b>Ultimate Destruction</b></td>
-      <td style="padding: 10px; border: 1px solid #d0d7de; text-align: center;">&lt; 25%</td>
+      <td style="padding: 10px; border: 1px solid #d0d7de; text-align: center;">at 25%</td>
       <td style="padding: 10px; border: 1px solid #d0d7de; text-align: center;">1x</td>
       <td style="padding: 10px; border: 1px solid #d0d7de;">The boss grows huge and becomes almost invincible. He then flys up and throws TNT at you. Bounce it back 5 times before the time runs out.</td>
     </tr>
     <tr>
       <td style="padding: 10px; border: 1px solid #d0d7de;"><b>Anvil Rush</b></td>
-      <td style="padding: 10px; border: 1px solid #d0d7de; text-align: center;">&lt; <83%</td>
-      <td style="padding: 10px; border: 1px solid #d0d7de; text-align: center;">25 seconds</td>
+      <td style="padding: 10px; border: 1px solid #d0d7de; text-align: center;">&lt; 83%</td>
+      <td style="padding: 10px; border: 1px solid #d0d7de; text-align: center;">min 25 seconds (After that 3%/5% each second)</td>
       <td style="padding: 10px; border: 1px solid #d0d7de;">The boss grabs an anvil and repeatedly tries to stomp you.</td>
     </tr>
     <tr>
       <td style="padding: 10px; border: 1px solid #d0d7de;"><b>Heal Beams</b></td>
-      <td style="padding: 10px; border: 1px solid #d0d7de; text-align: center;">&lt; <83%</td>
-      <td style="padding: 10px; border: 1px solid #d0d7de; text-align: center;">45/30 seconds</td>
+      <td style="padding: 10px; border: 1px solid #d0d7de; text-align: center;">&lt; 66%</td>
+      <td style="padding: 10px; border: 1px solid #d0d7de; text-align: center;">min 45/30 seconds (After that 5%/10% each second)</td>
       <td style="padding: 10px; border: 1px solid #d0d7de;">The boss teleports to the center and throws 5 beacons healing him over time. Break them by standing on them.</td>
     </tr>
   </tbody>
