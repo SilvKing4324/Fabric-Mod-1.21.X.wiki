@@ -10,5 +10,5 @@
 There are no known crashes yet
 # Next Chapter
 # Table of Contents
-- [[Home|Home]]
+- [[Introduction|Home]]
 - [[New Items|New Items]]
