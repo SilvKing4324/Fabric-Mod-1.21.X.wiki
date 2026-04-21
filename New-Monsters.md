@@ -205,7 +205,7 @@ This Golem protects surrounding Magna Family Mobs. You should probably target hi
   </tbody>
 </table>
 
-The Boss of the Magna Family and protector of the Dark World Orb. He is very hard to beat. Prot 4 Max Enchanted Titan Armor with Spare Set recommended
+The Boss of the Magna Family and protector of the Dark World Orb. He is very hard to beat. Prot 4 Max Enchanted Titan Armor with Spare Set recommended. He has various active and passive abilitys listed here:
 
 <table style="width: 100%; border-collapse: collapse; margin-top: 10px;">
   <thead>
@@ -261,6 +261,8 @@ The Boss of the Magna Family and protector of the Dark World Orb. He is very har
     </tr>
   </tbody>
 </table>
+
+He cannot be found but summoned using a Titan Heart on a Matrix Block which can be found inside the Lava Arena structure.
 
 # Final Boss
 Currently work in progress.
