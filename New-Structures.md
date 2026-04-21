@@ -1,5 +1,5 @@
 # How to use this
-If you are looking for a specific Item use Crtl + F and type the Item Name in the box. If you just want an overview over everything scroll down.
+If you are looking for a specific Structure use Crtl + F and type the Structure Name in the box. If you just want an overview over everything scroll down.
 If you want to continue ahead: 
 - [[Introduction|Home]]
 - [[The Dark World|The Dark World]]
