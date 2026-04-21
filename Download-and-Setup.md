@@ -8,4 +8,7 @@
 3. Here you can configure it however you want. Make sure to make no typos and only edit where you are supposed to
 # Troubleshooting
 There are no known crashes yet
-# To the next Chapter
+# Next Chapter
+# Table of Contents
+- [[Introduction|Introduction]]
+- [[New Items|New Items]]
