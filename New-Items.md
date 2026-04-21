@@ -64,12 +64,53 @@ Also used to craft the Titan Heart.
 ### How to obtain:
 Combine the Netherite Armorpiece/Tool with a Titan Ingot and Titan Upgrade Template or Universal Upgrade Template in a smithing table.
 ### Use:
-The 2nd best Armor and best Tools in the game. Also needed for the Dark Titan Upgrade. For more Infos click [[here|Titan and Dark Titan]
+The 2nd best Armor and best Tools in the game. Also needed for the Dark Titan Upgrade. For more Infos click [[here|Titan and Dark Titan]]
 ## Dark Titan Armor
 ### How to obtain:
 Combine the Titan Armorpiece/Tool with a Dark Titan Ingot and Universal Upgrade Template in a smithing table.
 ### Use:
-The Best Armor in the game. For more Infos click [[here|Titan and Dark Titan]
+The Best Armor in the game. For more Infos click [[here|Titan and Dark Titan]]
+## Titan Horse Armor
+### How to obtain:
+TODO
+### Use:
+Best Horse Armor.
+## Silv Smithing Template
+### How to obtain:
+TODO
+## Titan Bow:
+### How to obtain:
+TODO
+### Use:
+Shoots further, faster and harder than a regular Bow.
+## Necron Doom Music Disc
+### How to obtain:
+Rare Drop from a Creeper
+## Dragon Scale
+### How to obtain:
+Drops from the Ender Dragon
+## Honey Berry / Casino Fruit
+### How to obtain:
+Can be harvested from the Honey Berry Bush which can be found in the overworld.
+### Use:
+Can be eaten but restores barely any saturation and no nutrition.
+Gives you random effects listed below
+<details>
+  <summary><b>Click to expand: Status Effects & Probabilities</b></summary>
 
+| Effect | Chance | Duration | Amplifier (Level) |
+| :--- | :--- | :--- | :--- |
+| Blindness | 10% | 20s | I |
+| Poison | 10% | 20s | I |
+| Hunger | 10% | 60s | XVI (15) |
+| Nausea | 10% | 10s | I |
+| Absorption | 100% | 20s | V (4) |
+| Haste | 100% | 30s | I |
+| Haste | 10% | 45s | II (1) |
+| Hunger | 100% | 60s | VI (5) |
 
+</details>
+
+### Useful Tricks:
+Can be used to instamine and for very high absorption. Could be useful in Bossfights.
 # Blocks
