@@ -113,4 +113,141 @@ Gives you random effects listed below
 
 ### Useful Tricks:
 Can be used to instamine and for very high absorption. Could be useful in Bossfights.
+
+## Tomahawk
+### How to obtain:
+Can be found in chests
+### Use:
+Can be thrown at enemys inflicting 6 damage. 
+## Spectre Staff
+### How to obtain:
+Drops from Killing the Magna Titan Boss
+### Use:
+Shoots a fireball dealing 30 Damage and setting enemys on fire. 
+Can also ignite Blocks
+## Titan Heart
+### How to obtain:
+Crafting Recipe
+<table style="text-align: center; border-collapse: collapse;">
+  <tr>
+    <td style="width: 80px; height: 80px; border: 2px solid #555; background-color: #f0f0f0;">Netherite Ingot</td>
+    <td style="width: 80px; height: 80px; border: 2px solid #555; background-color: #f0f0f0;">Amethyst Cluster</td>
+    <td style="width: 80px; height: 80px; border: 2px solid #555; background-color: #f0f0f0;">Netherite Ingot</td>
+  </tr>
+  <tr>
+    <td style="width: 80px; height: 80px; border: 2px solid #555; background-color: #f0f0f0;">Nether Star</td>
+    <td style="width: 80px; height: 80px; border: 2px solid #555; background-color: #f0f0f0;">Starlight Ashes</td>
+    <td style="width: 80px; height: 80px; border: 2px solid #555; background-color: #f0f0f0;">Nether Star</td>
+  </tr>
+  <tr>
+    <td style="width: 80px; height: 80px; border: 2px solid #555; background-color: #f0f0f0;">Titan Ingot</td>
+    <td style="width: 80px; height: 80px; border: 2px solid #555; background-color: #f0f0f0;">Nether Star</td>
+    <td style="width: 80px; height: 80px; border: 2px solid #555; background-color: #f0f0f0;">Titan Ingot</td>
+  </tr>
+</table>
+
+<p><b>Output:</b> 1x <i>Titan Heart</i></p>
+
+### Use:
+Needed to spawn the Magna Titan Boss.
+Right Click a Matrix Block with it to spawn the Boss. 
+The Matrix Block can only be found in a rare structure.
+### Useful Tricks:
+Do not spawn the Boss with low gear. Be prepared for everything!
+## Dark World Orb
+### How to obtain:
+Drops from the Magna Titan Boss
+### Use:
+Used to craft the Dark World Key
+## Dark World Key
+### How to obtain:
+Crafting Recipe:
+<table style="text-align: center; border-collapse: collapse;">
+  <tr>
+    <td style="width: 80px; height: 80px; border: 2px solid #555; background-color: #f0f0f0;">Titan Ingot</td>
+    <td style="width: 80px; height: 80px; border: 2px solid #555; background-color: #f0f0f0;">Titan Heart</td>
+    <td style="width: 80px; height: 80px; border: 2px solid #555; background-color: #f0f0f0;">Titan Ingot</td>
+  </tr>
+  <tr>
+    <td style="width: 80px; height: 80px; border: 2px solid #555; background-color: #f0f0f0;">Dragon Scale</td>
+    <td style="width: 80px; height: 80px; border: 2px solid #555; background-color: #f0f0f0;">Nether Star</td>
+    <td style="width: 80px; height: 80px; border: 2px solid #555; background-color: #f0f0f0;">Dragon Scale</td>
+  </tr>
+  <tr>
+    <td style="width: 80px; height: 80px; border: 2px solid #555; background-color: #f0f0f0;">Titan Ingot</td>
+    <td style="width: 80px; height: 80px; border: 2px solid #555; background-color: #f0f0f0;">Dark World Orb</td>
+    <td style="width: 80px; height: 80px; border: 2px solid #555; background-color: #f0f0f0;">Titan Ingot</td>
+  </tr>
+</table>
+
+<p><b>Output:</b> 1x <i>Dark World Key</i></p>
+### Use:
+Activates A Portal to the Dark World when placed inside a Pedestal
+
+## Titan Upgrade Template
+### How to obtain:
+Crafting Recipe:
+<table style="text-align: center; border-collapse: collapse;">
+  <tr>
+    <td style="width: 80px; height: 80px; border: 2px solid #555; background-color: #f0f0f0;">Titan Ingot</td>
+    <td style="width: 80px; height: 80px; border: 2px solid #555; background-color: #f0f0f0;">Titan Ingot</td>
+    <td style="width: 80px; height: 80px; border: 2px solid #555; background-color: #f0f0f0;">Titan Ingot</td>
+  </tr>
+  <tr>
+    <td style="width: 80px; height: 80px; border: 2px solid #555; background-color: #f0f0f0;">Titan Ingot</td>
+    <td style="width: 80px; height: 80px; border: 2px solid #555; background-color: #f0f0f0;">Netherite Upgrade Template</td>
+    <td style="width: 80px; height: 80px; border: 2px solid #555; background-color: #f0f0f0;">Titan Ingot</td>
+  </tr>
+  <tr>
+    <td style="width: 80px; height: 80px; border: 2px solid #555; background-color: #f0f0f0;">Titan Ingot</td>
+    <td style="width: 80px; height: 80px; border: 2px solid #555; background-color: #f0f0f0;">Titan Ingot</td>
+    <td style="width: 80px; height: 80px; border: 2px solid #555; background-color: #f0f0f0;">Titan Ingot</td>
+  </tr>
+</table>
+
+<p><b>Output:</b> 1x <i>Titan Upgrade Template</i></p>
+
+### Use:
+Used for upgrading Netherite Armor combined with a Titan ingot into Titan Armor
+## Universal Upgrade Template
+### How to obtain:
+Crafting Recipe:
+<table style="text-align: center; border-collapse: collapse;">
+  <tr>
+    <td style="width: 80px; height: 80px; border: 2px solid #555; background-color: #f0f0f0;"></td>
+    <td style="width: 80px; height: 80px; border: 2px solid #555; background-color: #f0f0f0;">Dark Titan Ingot</td>
+    <td style="width: 80px; height: 80px; border: 2px solid #555; background-color: #f0f0f0;"></td>
+  </tr>
+  <tr>
+    <td style="width: 80px; height: 80px; border: 2px solid #555; background-color: #f0f0f0;">Dark Titan Ingot</td>
+    <td style="width: 80px; height: 80px; border: 2px solid #555; background-color: #f0f0f0;">Titan Upgrade Template</td>
+    <td style="width: 80px; height: 80px; border: 2px solid #555; background-color: #f0f0f0;">Dark Titan Ingot</td>
+  </tr>
+  <tr>
+    <td style="width: 80px; height: 80px; border: 2px solid #555; background-color: #f0f0f0;"></td>
+    <td style="width: 80px; height: 80px; border: 2px solid #555; background-color: #f0f0f0;">Dark Titan Ingot</td>
+    <td style="width: 80px; height: 80px; border: 2px solid #555; background-color: #f0f0f0;"></td>
+  </tr>
+</table>
+
+<p><b>Output:</b> 2x <i>Universal Upgrade Template</i></p>
+
+### Use:
+Used for Upgrading all types of armor including Titan Armor combined with a Dark Titan Ingot into Dark Titan Armor.
 # Blocks
+## Chair
+### How to obtain:
+Can only be found in a structure
+## Pedestal
+### How to obtain:
+Cannot be obtained. Spawns inside an Ancient City.
+### Use:
+When activated with a Dark World Key, spawns a Portal to the Dark World
+## Titan TNT
+### How to obtain:
+Can be found in some structures
+### Use:
+Has a bigger Explosion than TNT
+## Matrix Block
+### How to obtain:
+Cannot be obtained. Spawns inside a Lava Arena.
