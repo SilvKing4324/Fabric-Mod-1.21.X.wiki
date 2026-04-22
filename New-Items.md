@@ -26,7 +26,7 @@ Can be looted inside a structure in the Dark World.
 Used for the best gear in this mod. For a more detailed explanation click [[here|Titan and Dark Titan]]
 ## Chisel:
 ### How to obtain:
-Can be found in Igloo Chests
+Can be found in Igloo Chests and the Desert Dungeon
 ### Use:
 Converts Blocks into their Chiseled Variants
 Also used for special conversions.
@@ -43,6 +43,7 @@ All conversions listed Below:
 | Deepslate | Polished Deepslate |
 | Cobbled Deepslate | Polished Deepslate |
 | Nightslate | Night Bricks |
+| Beacon | Magic Block |
 </details>
 
 ## Super Flower & Super Flower Seeds
@@ -56,7 +57,7 @@ Can also be farmed via the seed.
 Recommended as a food choice for combat. 
 ## Starlight Ashes
 ### How to obtain:
-TODO
+5% Chance to Drop from a Titan Player
 ### Use: 
 Can be used as a VERY long lasting fuel in the Furnace. 
 Also used to craft the Titan Heart.
@@ -83,6 +84,30 @@ Rarely found in the Desert Dungeon Note Block Puzzle
 TODO
 ### Use:
 Shoots further, faster and harder than a regular Bow.
+## Titan Hammer:
+### How to obtain:
+Crafting Recipe:
+
+<table style="text-align: center; border-collapse: collapse;">
+  <tr>
+    <td style="width: 80px; height: 80px; border: 2px solid #555; background-color: #f0f0f0;"></td>
+    <td style="width: 80px; height: 80px; border: 2px solid #555; background-color: #f0f0f0;">Block Of Titan</td>
+    <td style="width: 80px; height: 80px; border: 2px solid #555; background-color: #f0f0f0;"></td>
+  </tr>
+  <tr>
+    <td style="width: 80px; height: 80px; border: 2px solid #555; background-color: #f0f0f0;"></td>
+    <td style="width: 80px; height: 80px; border: 2px solid #555; background-color: #f0f0f0;">Stick</td>
+    <td style="width: 80px; height: 80px; border: 2px solid #555; background-color: #f0f0f0;">Block Of Titan</td>
+  </tr>
+  <tr>
+    <td style="width: 80px; height: 80px; border: 2px solid #555; background-color: #f0f0f0;">Stick</td>
+    <td style="width: 80px; height: 80px; border: 2px solid #555; background-color: #f0f0f0;"></td>
+    <td style="width: 80px; height: 80px; border: 2px solid #555; background-color: #f0f0f0;"></td>
+  </tr>
+</table>
+
+<p><b>Output:</b> 2x <i>Universal Upgrade Template</i></p>
+
 ## Necron Doom Music Disc
 ### How to obtain:
 Rare Drop from a Creeper
@@ -246,6 +271,27 @@ When activated with a Dark World Key, spawns a Portal to the Dark World
 ## Titan TNT
 ### How to obtain:
 Can be found in some structures
+Crafting Recipe:
+<table style="text-align: center; border-collapse: collapse;">
+  <tr>
+    <td style="width: 80px; height: 80px; border: 2px solid #555; background-color: #f0f0f0;">Titan Ingot</td>
+    <td style="width: 80px; height: 80px; border: 2px solid #555; background-color: #f0f0f0;">Titan Ingot</td>
+    <td style="width: 80px; height: 80px; border: 2px solid #555; background-color: #f0f0f0;">Titan Ingot</td>
+  </tr>
+  <tr>
+    <td style="width: 80px; height: 80px; border: 2px solid #555; background-color: #f0f0f0;">TNT</td>
+    <td style="width: 80px; height: 80px; border: 2px solid #555; background-color: #f0f0f0;">TNT</td>
+    <td style="width: 80px; height: 80px; border: 2px solid #555; background-color: #f0f0f0;">TNT</td>
+  </tr>
+  <tr>
+    <td style="width: 80px; height: 80px; border: 2px solid #555; background-color: #f0f0f0;">Titan Ingot</td>
+    <td style="width: 80px; height: 80px; border: 2px solid #555; background-color: #f0f0f0;">Titan Ingot</td>
+    <td style="width: 80px; height: 80px; border: 2px solid #555; background-color: #f0f0f0;">Titan Ingot</td>
+  </tr>
+</table>
+
+<p><b>Output:</b> 1x <i>Titanium TNT</i></p>
+
 ### Use:
 Has a bigger Explosion than TNT
 ## Matrix Block
