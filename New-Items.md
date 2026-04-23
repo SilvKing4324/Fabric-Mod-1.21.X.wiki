@@ -261,6 +261,13 @@ Crafting Recipe:
 
 ### Use:
 Used for Upgrading all types of armor including Titan Armor combined with a Dark Titan Ingot into Dark Titan Armor.
+
+## Eternal Elytra:
+### How to obtain:
+Can be found in an Eternal City
+### Use:
+Better Elytra. Allows faster gliding without loosing momentum. 
+Can get height easily with semi efficient flight.
 # Blocks
 ## Chair
 ### How to obtain:
