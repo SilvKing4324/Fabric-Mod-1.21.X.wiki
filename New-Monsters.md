@@ -63,7 +63,7 @@ A passive animal often found in plains biomes. Looks scary but doesnt harm you
     </tr>
     <tr>
       <td style="padding: 8px; border-bottom: 1px solid #d0d7de;"><b>🛡️ Defense</b></td>
-      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;">80% Reduction</td>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;">40% Reduction</td>
     </tr>
     <tr style="background-color: #fff9e6;">
       <td style="padding: 8px; vertical-align: top;"><b>✨ Ability</b></td>
