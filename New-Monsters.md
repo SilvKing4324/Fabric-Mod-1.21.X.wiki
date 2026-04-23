@@ -109,6 +109,7 @@ Can also be found in Strongholds and Desert Dungeons.
 
 A Hostile Mob found in the Eternal City. If you think normal Shulkers are annoying then check out this one.
 Applies Levitation 2, Nausea and Vulnerability 5 for 20s/20s/30s. Shoots a lot faster and a lot stronger than a normal Shulker. 
+Can Dupe itself when hit with am Eternal Shulker Bullet. Can also Dupe itself into a Shulker.
 
 <table style="width: 100%; max-width: 400px; border: 1px solid #d0d7de; border-radius: 6px; border-collapse: separate; overflow: hidden; font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;">
   <thead style="background-color: #f6f8fa;">
