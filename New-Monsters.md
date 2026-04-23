@@ -78,6 +78,40 @@ Can also be found in Strongholds and Desert Dungeons.
   <thead style="background-color: #f6f8fa;">
     <tr>
       <th colspan="2" style="padding: 10px; text-align: center; font-size: 1.2em; border-bottom: 1px solid #d0d7de;">
+        👾 Eternal Shulker      </th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de; width: 40%;"><b>❤️ Health</b></td>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;">60</td>
+    </tr>
+    <tr>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;"><b>⚔️ Damage</b></td>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;">8 (Medium)</td>
+    </tr>
+    <tr>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;"><b>🏃 Speed</b></td>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;">0 (Teleports)</td>
+    </tr>
+    <tr>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;"><b>🛡️ Defense</b></td>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;">0%/80% (In Shell)</td>
+    </tr>
+    <tr style="background-color: #fff9e6;">
+      <td style="padding: 8px; vertical-align: top;"><b>✨ Ability</b></td>
+      <td style="padding: 8px;"><b>I see you:</b> Consecutive hits deal more damage.</td>
+    </tr>
+  </tbody>
+</table>
+
+A Hostile Mob found in the Eternal City. If you think normal Shulkers are annoying then check out this one.
+Applies Levitation 2, Nausea and Vulnerability 5 for 20s/20s/30s. Shoots a lot faster and a lot stronger than a normal Shulker. 
+
+<table style="width: 100%; max-width: 400px; border: 1px solid #d0d7de; border-radius: 6px; border-collapse: separate; overflow: hidden; font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;">
+  <thead style="background-color: #f6f8fa;">
+    <tr>
+      <th colspan="2" style="padding: 10px; text-align: center; font-size: 1.2em; border-bottom: 1px solid #d0d7de;">
         👾 Magna Minion
       </th>
     </tr>
