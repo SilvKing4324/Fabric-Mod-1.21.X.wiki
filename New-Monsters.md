@@ -59,7 +59,7 @@ A passive animal often found in plains biomes. Looks scary but doesnt harm you
     </tr>
     <tr>
       <td style="padding: 8px; border-bottom: 1px solid #d0d7de;"><b>🏃 Speed</b></td>
-      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;">0.33 (Fast)</td>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;">0.3 (Medium)</td>
     </tr>
     <tr>
       <td style="padding: 8px; border-bottom: 1px solid #d0d7de;"><b>🛡️ Defense</b></td>
@@ -75,6 +75,41 @@ A passive animal often found in plains biomes. Looks scary but doesnt harm you
 An agressive hostile Mob which is VERY strong. Its said it guards important places. It fights like a player and shreds through your armor.
 Spawns naturally in the Dark World.
 Can also be found in Strongholds and Desert Dungeons.
+
+<table style="width: 100%; max-width: 400px; border: 1px solid #d0d7de; border-radius: 6px; border-collapse: separate; overflow: hidden; font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;">
+  <thead style="background-color: #f6f8fa;">
+    <tr>
+      <th colspan="2" style="padding: 10px; text-align: center; font-size: 1.2em; border-bottom: 1px solid #d0d7de;">
+        👾 Dark Shadow 
+      </th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de; width: 40%;"><b>❤️ Health</b></td>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;">15</td>
+    </tr>
+    <tr>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;"><b>⚔️ Damage</b></td>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;">10</td>
+    </tr>
+    <tr>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;"><b>🏃 Speed</b></td>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;">0.42 (Very Fast)</td>
+    </tr>
+    <tr>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;"><b>🛡️ Defense</b></td>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;">40% Reduction</td>
+    </tr>
+    <tr style="background-color: #fff9e6;">
+      <td style="padding: 8px; vertical-align: top;"><b>✨ Ability</b></td>
+      <td style="padding: 8px;"><b>Shadow Knock:</b> Increases Darkness World Fog with each hit.</td>
+    </tr>
+  </tbody>
+</table>
+
+This Dangerous Mob can only be found in the Dark World. It is very fast and hard to see. 
+When it hits you it knocks you up in the air and increases the Dark World Fog around you by ~1.5% per hit
 
 <table style="width: 100%; max-width: 400px; border: 1px solid #d0d7de; border-radius: 6px; border-collapse: separate; overflow: hidden; font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;">
   <thead style="background-color: #f6f8fa;">
