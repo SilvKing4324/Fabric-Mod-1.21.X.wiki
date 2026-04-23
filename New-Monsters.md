@@ -3,6 +3,8 @@ If you are looking for a specific Monster use Crtl + F and type the Monster Name
 If you want to continue ahead: 
 - [[Introduction|Home]]
 - [[New Structures|New Structures]]
+
+Note all Damage Values are given for Medium Difficulty.
 # Animals
 <table style="width: 100%; max-width: 400px; border: 1px solid #d0d7de; border-radius: 6px; border-collapse: separate; overflow: hidden; font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;">
   <thead style="background-color: #f6f8fa;">
