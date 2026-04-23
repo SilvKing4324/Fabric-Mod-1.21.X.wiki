@@ -107,6 +107,9 @@ This one isnt new but very different. It is a lot bigger and much harder to find
 </table>
 </div>
 
+It might not seem rare but the Eternal City is a rare Variant of the End City. Every 5th End City is replaced with it. 
+It contains even better loot than the End City and might contain the Eternal Elytra.
+
 # Dark World Structures
 ## Dark Bastions
 All 4 Bastion Types are back. But different.
