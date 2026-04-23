@@ -83,6 +83,30 @@ Be prepared to face Titan Players in there.
 This one isnt new but very different. It is a lot bigger and much harder to find the portal room. It also contains Titan Players guarding the End Dimension.
 # Nether Structures
 # End Structures
+## Eternal City
+<div style="max-width: 500px; border: 1px solid #d0d7de; border-radius: 8px; overflow: hidden; font-family: sans-serif; margin-bottom: 20px;">
+  <div style="background-color: #24292f; color: white; padding: 15px; text-align: center; font-size: 1.5em; font-weight: bold;">
+  </div>
+  <table style="width: 100%; border-collapse: collapse;">
+    <tr>
+      <td style="padding: 12px; border-bottom: 1px solid #d0d7de; background-color: #f6f8fa; width: 40%;"><b>🌍 Spawn Biome</b></td>
+      <td style="padding: 12px; border-bottom: 1px solid #d0d7de;">Outer End Islands</td>
+    </tr>
+    <tr>
+      <td style="padding: 12px; border-bottom: 1px solid #d0d7de; background-color: #f6f8fa;"><b>🎲 Rarity</b></td>
+      <td style="padding: 12px; border-bottom: 1px solid #d0d7de;">
+        <span style="background-color: #fff5b1; padding: 2px 6px; border-radius: 4px; border: 1px solid #d4a017;">Very Rare</span> 
+        <small>(Spacing: 20 chunks)</small>
+      </td>
+    </tr>
+    <tr>
+      <td style="padding: 12px; background-color: #f6f8fa;"><b>📏 Size</b></td>
+      <td style="padding: 12px;">Medium (5 chunks)</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+
 # Dark World Structures
 ## Dark Bastions
 All 4 Bastion Types are back. But different.
