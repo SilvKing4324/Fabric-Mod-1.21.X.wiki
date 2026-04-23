@@ -73,7 +73,7 @@ Combine the Titan Armorpiece/Tool with a Dark Titan Ingot and Universal Upgrade 
 The Best Armor in the game. For more Infos click [[here|Titan and Dark Titan]]
 ## Titan Horse Armor
 ### How to obtain:
-TODO
+Found in Eternal City Chests
 ### Use:
 Best Horse Armor.
 ## Silv Smithing Template
@@ -206,11 +206,13 @@ Crafting Recipe:
 </table>
 
 <p><b>Output:</b> 1x <i>Dark World Key</i></p>
+
 ### Use:
 Activates A Portal to the Dark World when placed inside a Pedestal
 
 ## Titan Upgrade Template
 ### How to obtain:
+Can be found in Eternal City Chests
 Crafting Recipe:
 <table style="text-align: center; border-collapse: collapse;">
   <tr>
@@ -290,7 +292,7 @@ Crafting Recipe:
   </tr>
 </table>
 
-<p><b>Output:</b> 1x <i>Titanium TNT</i></p>
+<p><b>Output:</b> 1x <i>Titan TNT</i></p>
 
 ### Use:
 Has a bigger Explosion than TNT
