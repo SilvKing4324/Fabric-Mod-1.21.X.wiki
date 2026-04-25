@@ -115,6 +115,212 @@ When it hits you it knocks you up in the air and increases the Dark World Fog ar
   <thead style="background-color: #f6f8fa;">
     <tr>
       <th colspan="2" style="padding: 10px; text-align: center; font-size: 1.2em; border-bottom: 1px solid #d0d7de;">
+        👾 Necro Pig 
+      </th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de; width: 40%;"><b>❤️ Health</b></td>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;">24</td>
+    </tr>
+    <tr>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;"><b>⚔️ Damage</b></td>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;">8</td>
+    </tr>
+    <tr>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;"><b>🏃 Speed</b></td>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;">0.3 (Medium)</td>
+    </tr>
+    <tr>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;"><b>🛡️ Defense</b></td>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;">0% Reduction</td>
+    </tr>
+    <tr style="background-color: #fff9e6;">
+      <td style="padding: 8px; vertical-align: top;"><b>✨ Ability</b></td>
+      <td style="padding: 8px;"><b>Charge Attack:</b> Can charge at you dealing 2.5x Damage and weakens you significantly.</td>
+    </tr>
+  </tbody>
+</table>
+
+Part of the Necro Family and found in the Dark World. Can be very strong if caught in a ram combo. A shield against him is recommended.
+
+<table style="width: 100%; max-width: 400px; border: 1px solid #d0d7de; border-radius: 6px; border-collapse: separate; overflow: hidden; font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;">
+  <thead style="background-color: #f6f8fa;">
+    <tr>
+      <th colspan="2" style="padding: 10px; text-align: center; font-size: 1.2em; border-bottom: 1px solid #d0d7de;">
+        👾 Necro Cow 
+      </th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de; width: 40%;"><b>❤️ Health</b></td>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;">24</td>
+    </tr>
+    <tr>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;"><b>⚔️ Damage</b></td>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;">20</td>
+    </tr>
+    <tr>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;"><b>🏃 Speed</b></td>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;">0.4 (Very Fast)</td>
+    </tr>
+    <tr>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;"><b>🛡️ Defense</b></td>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;">16% Reduction</td>
+    </tr>
+    <tr style="background-color: #fff9e6;">
+      <td style="padding: 8px; vertical-align: top;"><b>✨ Ability</b></td>
+      <td style="padding: 8px;"><b>Invisible Cloak:</b> Turns invisible when close.</td>
+    </tr>
+  </tbody>
+</table>
+
+This Cow is part of the Necro family and can be found in the Dark World. It loves to confuse the enemy by turning invisible when close. Falls Back after hitting and turns visible again. Also a lot faster when locked on a target.
+
+<table style="width: 100%; max-width: 400px; border: 1px solid #d0d7de; border-radius: 6px; border-collapse: separate; overflow: hidden; font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;">
+  <thead style="background-color: #f6f8fa;">
+    <tr>
+      <th colspan="2" style="padding: 10px; text-align: center; font-size: 1.2em; border-bottom: 1px solid #d0d7de;">
+        👾 Necro Sheep
+      </th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de; width: 40%;"><b>❤️ Health</b></td>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;">30</td>
+    </tr>
+    <tr>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;"><b>⚔️ Damage</b></td>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;">18</td>
+    </tr>
+    <tr>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;"><b>🏃 Speed</b></td>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;">0.23 (Slow)</td>
+    </tr>
+    <tr>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;"><b>🛡️ Defense</b></td>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;">0% Reduction</td>
+    </tr>
+    <tr style="background-color: #fff9e6;">
+      <td style="padding: 8px; vertical-align: top;"><b>✨ Ability</b></td>
+      <td style="padding: 8px;"><b>Web Shield:</b> Shielded for one attack every 1.5 seconds</td>
+    </tr>
+  </tbody>
+</table>
+
+This Sheep is part of the Necro Family and can be found in the Dark World. It takes no Knockback and has a web shield protecting him from all damage for one hit. When broken spawns a web on the player. Shield regrows after 1.5 Seconds.
+
+<table style="width: 100%; max-width: 400px; border: 1px solid #d0d7de; border-radius: 6px; border-collapse: separate; overflow: hidden; font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;">
+  <thead style="background-color: #f6f8fa;">
+    <tr>
+      <th colspan="2" style="padding: 10px; text-align: center; font-size: 1.2em; border-bottom: 1px solid #d0d7de;">
+        👾 Necro Chicken/ Necro Baby Chicken
+      </th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de; width: 40%;"><b>❤️ Health</b></td>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;">70/8</td>
+    </tr>
+    <tr>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;"><b>⚔️ Damage</b></td>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;">0/12</td>
+    </tr>
+    <tr>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;"><b>🏃 Speed</b></td>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;">0.25/0.36 (Slow/Fast)</td>
+    </tr>
+    <tr>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;"><b>🛡️ Defense</b></td>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;">56%/0% Reduction </td>
+    </tr>
+    <tr style="background-color: #fff9e6;">
+      <td style="padding: 8px; vertical-align: top;"><b>✨ Ability</b></td>
+      <td style="padding: 8px;"><b>Fast Hatcher:</b>Hatches a Baby Chicken every 2 seconds.</td>
+    </tr>
+  </tbody>
+</table>
+
+This Chicken is part of the Necro Family and chases the player until close. When close it becomes a Baby Chicken Spawner and spawns one every 2 seconds.
+He can spawn up to 5 of them which hunt the player.
+
+<table style="width: 100%; max-width: 400px; border: 1px solid #d0d7de; border-radius: 6px; border-collapse: separate; overflow: hidden; font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;">
+  <thead style="background-color: #f6f8fa;">
+    <tr>
+      <th colspan="2" style="padding: 10px; text-align: center; font-size: 1.2em; border-bottom: 1px solid #d0d7de;">
+        👾 Necro Bee
+      </th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de; width: 40%;"><b>❤️ Health</b></td>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;">10<00/td>
+    </tr>
+    <tr>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;"><b>⚔️ Damage</b></td>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;">50</td>
+    </tr>
+    <tr>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;"><b>🏃 Speed</b></td>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;">0.5 (Very Fast)</td>
+    </tr>
+    <tr>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;"><b>🛡️ Defense</b></td>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;">0% Reduction </td>
+    </tr>
+    <tr style="background-color: #fff9e6;">
+      <td style="padding: 8px; vertical-align: top;"><b>✨ Ability</b></td>
+      <td style="padding: 8px;"><b>Deadly Sting:</b>Stings the player dealing massive Damage and Weakening him for a long duration.</td>
+    </tr>
+  </tbody>
+</table>
+
+This Bee is part of the Necro Family and can be found in the Dark World. It chases the player until either dead or it stings him. When stung the player
+gets massive Damage aswell as the following effects:
+
+<table>
+  <thead>
+    <tr>
+      <th>Effect</th>
+      <th>Level</th>
+      <th>Duration</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>Wither</b></td>
+      <td>2</td>
+      <td>120.0s</td>
+    </tr>
+    <tr>
+      <td><b>Anxiety (Makes the Screen Red and pixelated)</b></td>
+      <td>1</td>
+      <td>120.0s</td>
+    </tr>
+    <tr>
+      <td><b>Night Vision</b></td>
+      <td>1</td>
+      <td>120.0s</td>
+    </tr>
+   <tr>
+      <td><b>Vulnerability (Multiplies all Damage taken)</b></td>
+      <td>3 (x1.45)</td>
+      <td>300.0s</td>
+    </tr>
+  </tbody>
+</table>
+
+Make sure to kill it first.
+
+<table style="width: 100%; max-width: 400px; border: 1px solid #d0d7de; border-radius: 6px; border-collapse: separate; overflow: hidden; font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;">
+  <thead style="background-color: #f6f8fa;">
+    <tr>
+      <th colspan="2" style="padding: 10px; text-align: center; font-size: 1.2em; border-bottom: 1px solid #d0d7de;">
         👾 Eternal Shulker      </th>
     </tr>
   </thead>
