@@ -14,6 +14,9 @@ At its Base Value you have 20 minutes until it fully consumes you. There are var
 
 - Dark Titan Armor: Slows down Fog Rate by 10% per piece
 - Dark Shadow: Takes away 30 seconds per hit
+- Aniety: Increases Fog Rate by 25% per level
+
+Once you exit the Dark World the fog gets resetted.
 
 # Structures
 ## Dark Bastions
