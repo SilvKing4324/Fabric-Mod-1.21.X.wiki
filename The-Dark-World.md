@@ -8,6 +8,13 @@ This Dimension is the only place where you can find Dark Titan which is used to 
 It is also known for its weird Gravity. Almost all water is drained from this world and huge mountain ranges cover most regions.
 It also restricts the Elytra from being used.
 
+# Dark Fog
+This Dimension contains a special Fog called Dark Fog. The longer you are in this Dimension the closer it gets to you until you cant see anything.
+At its Base Value you have 20 minutes until it fully consumes you. There are various ways to increase/decrease this duration.
+
+- Dark Titan Armor: Slows down Fog Rate by 10% per piece
+- Dark Shadow: Takes away 30 seconds per hit
+
 # Structures
 ## Dark Bastions
 These Bastions are the repaired Version of the ones found in the Nether. They contain challenges which reward a Treasure Room containing 
@@ -18,6 +25,6 @@ These can only be found in the Midnight forest and are highlighted with a Beacon
 ## Soul Desert
 This wasteland is known for its Soul Soil. Legends say that many fallen soldiers died in this desert. The locals built graves for all fallen soldiers. 
 ## Midnight Forest
-This Muddy Land was once a forest but now its all sunken in Mud. If you are Lucky you find the Exit Gateway bringing you out of this World.
+This Dark Land is the main biome in the Dark World. If you are Lucky you find the Exit Gateway in there bringing you back out of this World.
 # Bosses
 # Useful Information
