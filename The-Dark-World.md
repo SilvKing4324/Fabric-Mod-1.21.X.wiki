@@ -4,8 +4,8 @@ If you want to continue ahead:
 - [[Titan and Dark Titan|Titan and Dark Titan]]
 
 This Dimension is used for the Hardest Challenges in the mod. It is flooded with strong mobs and dangerous Biomes.
-This Dimension is the only place where you can find Dark Titan which is used to make the best Armor in the Mod.
-It is also known for its weird Gravity. Almost all water is drained from this world and huge mountain ranges cover most regions.
+It is also the only place where you can find Dark Titan which is used to make the best Armor in the Mod.
+You can also find Dark Shards in here and create powerful Trait Cores. Almost all water is drained from this world and huge mountain ranges cover most regions.
 It also restricts the Elytra from being used.
 
 # Dark Fog
