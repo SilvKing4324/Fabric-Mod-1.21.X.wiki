@@ -327,7 +327,7 @@ He can spawn up to 5 of them which hunt the player.
   <tbody>
     <tr>
       <td style="padding: 8px; border-bottom: 1px solid #d0d7de; width: 40%;"><b>❤️ Health</b></td>
-      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;">10<00/td>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;">10</td>
     </tr>
     <tr>
       <td style="padding: 8px; border-bottom: 1px solid #d0d7de;"><b>⚔️ Damage</b></td>
