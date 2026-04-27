@@ -115,6 +115,40 @@ When it hits you it knocks you up in the air and increases the Dark World Fog ar
   <thead style="background-color: #f6f8fa;">
     <tr>
       <th colspan="2" style="padding: 10px; text-align: center; font-size: 1.2em; border-bottom: 1px solid #d0d7de;">
+        👾 Abyssal Shadow 
+      </th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de; width: 40%;"><b>❤️ Health</b></td>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;">15</td>
+    </tr>
+    <tr>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;"><b>⚔️ Damage</b></td>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;">12</td>
+    </tr>
+    <tr>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;"><b>🏃 Speed</b></td>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;">0.45 (Very Fast)</td>
+    </tr>
+    <tr>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;"><b>🛡️ Defense</b></td>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;">56% Reduction</td>
+    </tr>
+    <tr style="background-color: #fff9e6;">
+      <td style="padding: 8px; vertical-align: top;"><b>✨ Ability</b></td>
+      <td style="padding: 8px;"><b>Super Shadow Knock:</b> Increases Darkness World Fog with each hit. Launches you up high.</td>
+    </tr>
+  </tbody>
+</table>
+
+This Rare Mob can only be found in the Dark World if your Distance from Spawn is greater than 2000 Blocks (Circle). It then has a 50% Base Chance to replace the Dark Shadow.
+
+<table style="width: 100%; max-width: 400px; border: 1px solid #d0d7de; border-radius: 6px; border-collapse: separate; overflow: hidden; font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;">
+  <thead style="background-color: #f6f8fa;">
+    <tr>
+      <th colspan="2" style="padding: 10px; text-align: center; font-size: 1.2em; border-bottom: 1px solid #d0d7de;">
         👾 Necro Pig 
       </th>
     </tr>
