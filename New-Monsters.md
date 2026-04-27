@@ -183,6 +183,40 @@ Part of the Necro Family and found in the Dark World. Can be very strong if caug
   <thead style="background-color: #f6f8fa;">
     <tr>
       <th colspan="2" style="padding: 10px; text-align: center; font-size: 1.2em; border-bottom: 1px solid #d0d7de;">
+        👾 Necro Wolf 
+      </th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de; width: 40%;"><b>❤️ Health</b></td>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;">30</td>
+    </tr>
+    <tr>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;"><b>⚔️ Damage</b></td>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;">16</td>
+    </tr>
+    <tr>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;"><b>🏃 Speed</b></td>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;">0.4 (Fast)</td>
+    </tr>
+    <tr>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;"><b>🛡️ Defense</b></td>
+      <td style="padding: 8px; border-bottom: 1px solid #d0d7de;">16% Reduction</td>
+    </tr>
+    <tr style="background-color: #fff9e6;">
+      <td style="padding: 8px; vertical-align: top;"><b>✨ Ability</b></td>
+      <td style="padding: 8px;"><b>Item Steal:</b> Steals your Item once when below 30% HP.</td>
+    </tr>
+  </tbody>
+</table>
+
+This Wolf is a rare Creature which can only be found in the Dark World. It is part of the Necro Family. It can only be found if you are at least 2000 Blocks away from Spawn and has a 50% Chance to replace a Necro Pig. It can steal your item once at 30% HP and lets go of it when below 10% HP or after 30 seconds. I recommend to not hold your main weapon whenever he gets low.
+
+<table style="width: 100%; max-width: 400px; border: 1px solid #d0d7de; border-radius: 6px; border-collapse: separate; overflow: hidden; font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;">
+  <thead style="background-color: #f6f8fa;">
+    <tr>
+      <th colspan="2" style="padding: 10px; text-align: center; font-size: 1.2em; border-bottom: 1px solid #d0d7de;">
         👾 Necro Cow 
       </th>
     </tr>
