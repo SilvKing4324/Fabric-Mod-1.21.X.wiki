@@ -134,3 +134,31 @@ Housing: Activate a Redstone Machine with 5 Levers revealing a hidden entrance t
  
   </div>
 </details>
+
+## Refinery
+<div style="max-width: 500px; border: 1px solid #d0d7de; border-radius: 8px; overflow: hidden; font-family: sans-serif; margin-bottom: 20px;">
+  <div style="background-color: #24292f; color: white; padding: 15px; text-align: center; font-size: 1.5em; font-weight: bold;">
+  </div>
+  <table style="width: 100%; border-collapse: collapse;">
+    <tr>
+      <td style="padding: 12px; border-bottom: 1px solid #d0d7de; background-color: #f6f8fa; width: 40%;"><b>🌍 Spawn Biome</b></td>
+      <td style="padding: 12px; border-bottom: 1px solid #d0d7de;">Soul Desert, Midnight Forest</td>
+    </tr>
+    <tr>
+      <td style="padding: 12px; border-bottom: 1px solid #d0d7de; background-color: #f6f8fa;"><b>🎲 Rarity</b></td>
+      <td style="padding: 12px; border-bottom: 1px solid #d0d7de;">
+        <span style="background-color: #fff5b1; padding: 2px 6px; border-radius: 4px; border: 1px solid #d4a017;">Rare</span> 
+        <small>(Spacing: 40 chunks*)</small>
+      </td>
+    </tr>
+    <tr>
+      <td style="padding: 12px; background-color: #f6f8fa;"><b>📏 Size</b></td>
+      <td style="padding: 12px;">Small (1 chunk)</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+
+*It can only be found over 2000 Blocks away from spawn.
+This Structure is a small hut found in the Dark World. It is the only place where you can find the refinery block to refine your cores.
+It also contains a loot chest with various Dark Shards.
