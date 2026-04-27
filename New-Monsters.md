@@ -308,7 +308,7 @@ This Sheep is part of the Necro Family and can be found in the Dark World. It ta
     </tr>
     <tr style="background-color: #fff9e6;">
       <td style="padding: 8px; vertical-align: top;"><b>✨ Ability</b></td>
-      <td style="padding: 8px;"><b>Fast Hatcher:</b>Hatches a Baby Chicken every 2 seconds.</td>
+      <td style="padding: 8px;"><b>Fast Hatcher:</b> Hatches a Baby Chicken every 2 seconds.</td>
     </tr>
   </tbody>
 </table>
@@ -343,7 +343,7 @@ He can spawn up to 5 of them which hunt the player.
     </tr>
     <tr style="background-color: #fff9e6;">
       <td style="padding: 8px; vertical-align: top;"><b>✨ Ability</b></td>
-      <td style="padding: 8px;"><b>Deadly Sting:</b>Stings the player dealing massive Damage and Weakening him for a long duration.</td>
+      <td style="padding: 8px;"><b>Deadly Sting:</b> Stings the player dealing massive Damage and Weakening him for a long duration.</td>
     </tr>
   </tbody>
 </table>
