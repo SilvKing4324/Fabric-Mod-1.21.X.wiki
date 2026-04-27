@@ -270,6 +270,46 @@ Therefore its very hard to get a good roll with good effects. Also every type of
   </tbody>
 </table>
 
+# Dark Shards
+### Obtaining Dark Shards
+Dark Shards are used to upgrade the unrefined Dark Cores and you will need a lot of them. There are many ways to obtain them.
+
+**Mobs**: Most Mobs in the Dark World have a Chance to drop Dark Shards on death. The amount of it is dependant on the strength and rarity of the mob. 
+
+For Common Mobs the following formula defines the Base Drop Chance:
+
+
+    T1 Chance = 50% + (Distance/200) * 5%
+
+
+Rare Mobs found over 2000 Blocks drop T2 Shards calculated with the following formula:
+
+
+    T2 Shard Chance = 20% + ((SpawnDistance - 2000)/200) * 3%
+
+
+Legendary Mobs can be found over 5000 Blocks away from Spawn and drop T3 Shards calculated with the Following Formula:
+
+
+    T3 Shard Chance = 10% + ((SpawnDistance - 5000)/200) * 0.5%
+
+
+All of these Chances cap out at 50000 Blocks away from Spawn (The SpawnDistance is a circle not a box). When the Chance goes over 100% the drop is guaranteed and you have a chance for 2x drops and so on. These are **Base Chances** which can be further increased with Looting and the Bonus Shards Trait:
+
+
+    Final Chance = BaseChance * (1 + LootingLevel * 5%) * (1 + ShardChance in %) 
+
+There is still one more step before you actually get the Drops. There is a 1% Chance each time that your Shard Tier gets increased by 1.
+
+
+This system allows you to get more drops the further you are away from Spawn. Since you cannot move the Spawn, it rewards you for travelling further and managing your limited time in this dimension. Since blocks stay in the dimension there might be a valid reason to build a highway or some fast transportation method into this dimension. But be careful mobs also get stronger the further you are away from Spawn. Every 200 Blocks their HP increase by 20% and their damage increases by 10%.
+
+The other way to get Dark Shards are **Loot Chests**. Some structures contain loot boxes with decent amounts of shards.
+
+### How to use and upgrade Shards
+Shards can be upgraded by filling all 9 slots in the Crafting Grid with the previous Shard Tier. This crafting process can also be undone.
+Shards are used for upgrading Cores into higher tier Cores. Simply put one Shard above and one below the Core to upgrade it. You need a Shard 1 Tier above the Core Level you want to craft to create it.
+
 # Structures
 ## Dark Bastions
 These Bastions are the repaired Version of the ones found in the Nether. They contain challenges which reward a Treasure Room containing 
