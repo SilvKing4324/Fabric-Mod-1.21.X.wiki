@@ -29,6 +29,33 @@ If you want to continue ahead:
 </div>
 
 The Titanium Castle contains various different Blocks which can only be found there.
+
+## Desert Camp
+<div style="max-width: 500px; border: 1px solid #d0d7de; border-radius: 8px; overflow: hidden; font-family: sans-serif; margin-bottom: 20px;">
+  <div style="background-color: #24292f; color: white; padding: 15px; text-align: center; font-size: 1.5em; font-weight: bold;">
+  </div>
+  <table style="width: 100%; border-collapse: collapse;">
+    <tr>
+      <td style="padding: 12px; border-bottom: 1px solid #d0d7de; background-color: #f6f8fa; width: 40%;"><b>🌍 Spawn Biome</b></td>
+      <td style="padding: 12px; border-bottom: 1px solid #d0d7de;">Desert, Eroded Badlands, Badlands, Wooded Badlands</td>
+    </tr>
+    <tr>
+      <td style="padding: 12px; border-bottom: 1px solid #d0d7de; background-color: #f6f8fa;"><b>🎲 Rarity</b></td>
+      <td style="padding: 12px; border-bottom: 1px solid #d0d7de;">
+        <span style="background-color: #fff5b1; padding: 2px 6px; border-radius: 4px; border: 1px solid #d4a017;">Uncommon</span> 
+        <small>(Spacing: 16 chunks)</small>
+      </td>
+    </tr>
+    <tr>
+      <td style="padding: 12px; background-color: #f6f8fa;"><b>📏 Size</b></td>
+      <td style="padding: 12px;">Small (2 chunks)</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+
+The Desert Camp is a small Camp which can be found in all Desert Biomes. It contains the Entrance Shaft to a Desert Dungeon.
+
 ## Desert Dungeon
 <div style="max-width: 500px; border: 1px solid #d0d7de; border-radius: 8px; overflow: hidden; font-family: sans-serif; margin-bottom: 20px;">
   <div style="background-color: #24292f; color: white; padding: 15px; text-align: center; font-size: 1.5em; font-weight: bold;">
@@ -53,7 +80,7 @@ The Titanium Castle contains various different Blocks which can only be found th
 </table>
 </div>
 
-The Desert Dungeon is a hard to find Dungeon containing lots of different randomly generated rooms. It is a good place to find Titanium and other goods. 
+The Desert Dungeon is an underground Dungeon containing lots of different randomly generated rooms. It is a good place to find Titanium and other goods. It can be found by locating a desert camp and digging down inside the shaft.
 Be prepared to face Titan Players in there.
 ## Lava Arena
 <div style="max-width: 500px; border: 1px solid #d0d7de; border-radius: 8px; overflow: hidden; font-family: sans-serif; margin-bottom: 20px;">
